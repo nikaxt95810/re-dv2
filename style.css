@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+@media (min-width: 375.01px) {
+
+
+
+.out1{
+    display: none;
+}
+
+
+
+}
+
+
+
+
+@media (max-width: 375px) {
+ body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:hsl(209, 100%, 95%)
+}
+
+
+.head2{
+    width: 327px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.title2{
+   text-align: center;
+}
+
+
+.titletext1{
+    font-weight: 100;
+    color: hsl(212, 6%, 44%);
+   margin-bottom: 4px;
+
+}
+
+.titletext2 {
+    color: hsl(234, 12%, 34%);
+    margin-bottom: 15px;
+}
+
+.titletext3 {
+    color:hsl(212, 6%, 44%);
+    margin:25px;
+    padding: 0 7px;
+}
+
+
+.supervisor2{
+    width: 290px;
+    height: 200px;
+    background-color: white;
+    border-top:solid 4px hsl(180, 62%, 55%);
+    border-radius:8px;
+    padding: 20px;
+    position: relative;
+    box-shadow: 0 10px 10px hsl(212, 6%, 44%,0.2);
+     transition: 0.35s;
+     margin-bottom:20px;
+}
+
+.supervisor2:hover{
+    transform: scale(1.1);
+    box-shadow: 0 15px 15px hsl(212, 6%, 44%,0.2);
+}
+
+.supervisortext1{
+    color: hsl(234, 12%, 34%);
+    margin-bottom:10px;
+}
+
+.supervisortext2{
+    color: hsl(212, 6%, 44%);
+    margin-bottom:20px;
+}
+
+
+.supervisor2 img{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+
+
+.teambuilder2{
+    width: 290px;
+    height: 200px;
+    background-color: white;
+    border-top:solid 4px  hsl(0, 78%, 62%);
+    border-radius:8px;
+    padding: 20px;
+    box-shadow: 0 10px 10px hsl(212, 6%, 44%,0.2);
+    transition: 0.35s;
+    margin-bottom:20px;
+    position: relative;
+}
+
+.teambuilder2:hover{
+    transform: scale(1.1);
+    box-shadow: 0 15px 15px hsl(212, 6%, 44%,0.2);
+}
+
+.teambuildertext1{
+    color: hsl(234, 12%, 34%);
+    margin-bottom:10px;
+}
+
+.teambuildertext2{
+    color: hsl(212, 6%, 44%);
+    margin-bottom:20px;
+}
+
+
+.teambuilder2 img{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+   
+}
+    .karma2{
+    width: 290px;
+    height: 200px;
+    background-color: white;
+    border-top:solid 4px  hsl(34, 97%, 64%);
+    border-radius:8px;
+    padding: 20px;
+    box-shadow: 0 10px 10px hsl(212, 6%, 44%,0.2);
+    transition: 0.35s;
+    margin-bottom:20px;
+    position: relative;
+}
+
+.karma2:hover{
+    transform: scale(1.1);
+    box-shadow: 0 15px 15px hsl(212, 6%, 44%,0.2);
+}
+
+.karmatext1{
+    color: hsl(234, 12%, 34%);
+    margin-bottom:10px;
+}
+
+.karmatext2{
+    color: hsl(212, 6%, 44%);
+    margin-bottom:20px;
+}
+
+
+.karma2 img{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+   
+}
+
+    .calculator2{
+    width: 290px;
+    height: 200px;
+    background-color: white;
+    border-top:solid 4px  hsl(212, 86%, 64%);
+    border-radius:8px;
+    padding: 20px;
+    box-shadow: 0 10px 10px hsl(212, 6%, 44%,0.2);
+    transition: 0.35s;
+    margin-bottom:20px;
+    position: relative;
+}
+
+.calculator2:hover{
+    transform: scale(1.1);
+    box-shadow: 0 15px 15px hsl(212, 6%, 44%,0.2);
+}
+
+.caltext1{
+    color: hsl(234, 12%, 34%);
+    margin-bottom:10px;
+}
+
+.caltext2{
+    color: hsl(212, 6%, 44%);
+    margin-bottom:20px;
+}
+
+
+.calculator2 img{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+   
+}
+
+
+}
